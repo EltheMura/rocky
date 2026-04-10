@@ -1,0 +1,15 @@
+services:
+  robot-dev:
+    build:
+      context: ./docker/robot-dev
+    container_name: robot-dev
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./workspace:/workspace
+      - ${HOME}/.ssh:/home/roboticist/.ssh:ro
+    environment:
+      HOME: /home/roboticist
+      PYTHONDONTWRITEBYTECODE: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"

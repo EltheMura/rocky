@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+node_modules/
+build/
+dist/
+out/
+tmp/
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+docker-data/
+*.tar
